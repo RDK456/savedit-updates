@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Save Editor</title>
+<meta name="description" content="Edit game saves and change values in running single-player games on Windows. Free.">
+<style>
+  @font-face { font-family: Archivo; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; src: url(site/archivo-latin-wdth-normal.woff2) format('woff2'); }
+  :root { --paper: #f4f1ea; --ink: #111; --ink-2: #4a463f; --rule: #d6d0c2; --red: #d42a21; --red-ink: #b3211a; --teal: #0f7272; --surface: #fff; color-scheme: light; }
+  @media (prefers-color-scheme: dark) { :root { --paper: #15140f; --ink: #f4f1ea; --ink-2: #b9b3a6; --rule: #34312a; --red-ink: #ff8278; --surface: #0e0d0a; color-scheme: dark; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 Archivo, system-ui, sans-serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+  header.top { background: #111; color: #fff; }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; font-weight: 800; }
+  header.top a { color: #fff; font-weight: 600; font-size: 15px; }
+  .hero { padding: 64px 0 40px; }
+  h1 { font-size: clamp(40px, 7vw, 76px); line-height: .98; font-stretch: 80%; font-weight: 900; margin: 0 0 20px; letter-spacing: -.01em; }
+  .lede { font-size: 20px; color: var(--ink-2); max-width: 640px; margin: 0 0 28px; }
+  .cta { display: inline-flex; align-items: center; gap: 10px; background: var(--red); color: #fff; font-weight: 700; padding: 14px 22px; text-decoration: none; border: 2px solid var(--red); }
+  .cta:hover { background: var(--red-ink); border-color: var(--red-ink); }
+  .cta:focus-visible, a:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+  .fine { font-size: 14px; color: var(--ink-2); margin-top: 12px; }
+  section { padding: 40px 0; border-top: 2px solid var(--ink); }
+  h2 { font-size: 30px; font-stretch: 85%; margin: 0 0 10px; }
+  .two { display: grid; grid-template-columns: 1fr 1.6fr; gap: 32px; align-items: start; }
+  .two p { margin: 0 0 12px; }
+  ul.points { margin: 0; padding-left: 20px; }
+  ul.points li { margin: 6px 0; }
+  img.shot { width: 100%; height: auto; display: block; border: 2px solid var(--ink); }
+  .band { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; color: #fff; margin-bottom: 12px; }
+  .warn { border-left: 4px solid var(--red); padding: 10px 14px; background: var(--surface); max-width: 760px; }
+  footer { padding: 28px 0 40px; font-size: 14px; color: var(--ink-2); border-top: 1px solid var(--rule); }
+  a { color: inherit; }
+  @media (max-width: 760px) { .two { grid-template-columns: 1fr; } .hero { padding: 40px 0 28px; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><span>Save Editor</span><a href="https://github.com/RDK456/savedit-updates/releases/latest">Releases</a></div></header>
+<main class="wrap">
+  <div class="hero">
+    <h1>Change the numbers<br>in your games.</h1>
+    <p class="lede">Open a game save and edit gold, items or stats. Or pick a running single-player game and change values while you play.</p>
+    <a class="cta" href="https://github.com/RDK456/savedit-updates/releases/latest">Download for Windows</a>
+    <p class="fine">Free. Windows 10 and 11, 64-bit. Updates itself.</p>
+  </div>
+
+  <section class="two">
+    <div>
+      <span class="band" style="background:#1f5fbf">Save files</span>
+      <h2>Open a save, change it, save.</h2>
+      <ul class="points">
+        <li>Reads Unity, Unreal, Ren'Py, RPG Maker, JSON and more, or any file by searching a number you know.</li>
+        <li>Lists the saves found on your computer.</li>
+        <li>Tick several fields to set, add to or multiply them all at once.</li>
+        <li>Keeps the untouched file as a .bak, and compares any two saves.</li>
+        <li>Rename cryptic fields so you remember what <code>p_g</code> was.</li>
+      </ul>
+    </div>
+    <img class="shot" src="site/editor.png" width="1280" height="820" alt="Save Editor with a save open: two fields ticked, and a bar to set, add to or multiply them.">
+  </section>
+
+  <section class="two">
+    <div>
+      <span class="band" style="background:var(--teal)">Live game</span>
+      <h2>Find a value while you play.</h2>
+      <ul class="points">
+        <li>Type the number you see, change it in the game, scan again until one is left.</li>
+        <li>Lock it, keep it above a minimum, or set it with a hotkey (Ctrl+Alt+1 to 9).</li>
+        <li>Saved values are found again next time you start the game.</li>
+        <li>Presets, groups, undo, and a small window that stays over the game.</li>
+      </ul>
+    </div>
+    <img class="shot" src="site/live.png" width="1280" height="820" alt="The live game view: a scan box, and a saved value named Gold with its lock and hotkey.">
+  </section>
+
+  <section>
+    <h2>Single-player only</h2>
+    <p class="warn">Use it on games you play offline. Online games and anti-cheat can ban accounts for changing memory, so Save Editor will not attach to games with known anti-cheat.</p>
+  </section>
+</main>
+<footer><div class="wrap">Save Editor. Signed installer; updates are signed too.</div></footer>
+</body>
+</html>

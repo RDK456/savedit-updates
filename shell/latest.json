@@ -1,10 +1,10 @@
 {
- "version": "0.0.5",
- "pub_date": "2026-11-28T13:00:18.460Z",
+ "version": "0.0.6",
+ "pub_date": "2026-11-28T13:15:21.091Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHU4N1lYek9oWGxwZWhpb0FnMmdac3hVRk5LZHA5aXJ5dzJiMGhmTTh1WjhGLzlkMlFKRmwvSGx2OVJEUnU3R1dUREdJMGZlSmxBMkdSQTdGRWMrVjZDNEZWQzdtbHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcwODE4CWZpbGU6U2F2ZSBFZGl0b3JfMC4wLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMC41CmZ5dTU0ZDFHWVR1UFhsTUZCQTlnZmg2Y1pTQXhEYzQ4cXFtL1hVZU9pTGRaVDdRSWl1THFzcGNDMlJaY014RFdqUG1CQzBwSnRHeDBONEVOMXNXNERRPT0K",
-   "url": "https://rdk456.github.io/savedit-updates/shell/Save%20Editor_0.0.5_x64-setup.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHU4N1lYek9oWHROS2ViOWU5SmhLTTFCMFYwWlB5WlMza1VaNGNFcldBaStCdWlyNFIvVzRjWmtlUWFzZU5ncmRsUUhuTldjb3prR0pHejE4UTNvL25YS2RCU2wyTkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcxNzIwCWZpbGU6U2F2ZSBFZGl0b3JfMC4wLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMC42Ckp6UFFuckdpQ0p5QUs4L1RNQzZ3azJ6NWduVDh3S1d2b0NqVUh2SFY2NDEyaEtmWW8wcmh2Ulp1c3hoc1lCeEhiS1VQbGxPNXArYWl0Q1NjREprZ0NBPT0K",
+   "url": "https://rdk456.github.io/savedit-updates/shell/Save%20Editor_0.0.6_x64-setup.exe"
   }
  }
 }
